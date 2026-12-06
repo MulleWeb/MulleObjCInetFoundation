@@ -28,7 +28,7 @@ The library adds **NSURL** and **NSHost** classes.
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleObjCInetFoundation to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleObjCInetFoundation to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleObjCInetFoundation
@@ -38,7 +38,7 @@ mulle-sde add github:MulleWeb/MulleObjCInetFoundation
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleObjCInetFoundation and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleObjCInetFoundation and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
