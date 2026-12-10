@@ -1,3 +1,24 @@
+## 0.21.0
+
+feature: add -mulleData for reading URL data through scheme handlers
+
+* new `-mulleData` method on NSURL returns an NSData by dispatching to the registered scheme handler's optional `openURL` selector
+* `MulleURLSchemeHandler` gains an optional `openURL` selector for supplying data
+* `NSData(NSURL)` reads now route through `-mulleData`, so any scheme with a registered `openURL` handler is supported, not just `file:`
+
+
+
+* Fix the mulle-sde homepage links in README to point to https://mulle-sde.github.io/
+
+
+feature: add scheme handler support for reading URL data
+
+* new `-mulleData` method dispatches to the registered scheme handler's `openURL` selector
+* `MulleURLSchemeHandler` gains an optional `openURL` selector for loading data
+* `+dataWithContentsOfURL:` and `-initWithContentsOfURL:` now load data from any registered scheme instead of file URLs only
+* **BREAKING**: the ``mulle_strnstr`` declaration was removed from `NSURL.h`
+
+
 ## 0.20.0
 
 

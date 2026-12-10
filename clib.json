@@ -1,6 +1,6 @@
 {
    "name" : "MulleObjCInetFoundation",
-   "version" : "0.20.0",
+   "version" : "0.21.0",
    "description" : "📠 Internet-related classes like NSHost and NSURL for mulle-objc",
    "keywords" : [],
    "license" : "BSD-3-Clause",
